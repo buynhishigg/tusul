@@ -1,0 +1,231 @@
+/* Page layout */
+.sc-page {
+  min-height: 100vh;
+  display: flex;
+  background: #eef2ff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Sidebar */
+.sc-sidebar {
+  width: 230px;
+  background: #3f2bff;
+  color: #ffffff;
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sc-logo {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.sc-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sc-nav-item {
+  border-radius: 12px;
+  border: none;
+  padding: 10px 12px;
+  background: transparent;
+  color: #e5e7ff;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.sc-nav-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.sc-nav-item-active {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+.sc-back-btn {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  background: rgba(15, 23, 42, 0.18);
+  color: #f9fafb;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 24px;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.sc-back-btn:hover {
+  background: rgba(15, 23, 42, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Main */
+.sc-main {
+  flex: 1;
+  padding: 24px 32px;
+  background: #edf2ff;
+}
+
+/* Top bar */
+.sc-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.sc-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.sc-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Search */
+.sc-search-box {
+  position: relative;
+}
+
+.sc-search-input {
+  width: 260px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  font-size: 13px;
+  outline: none;
+}
+
+.sc-search-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Classes */
+.sc-classes-section {
+  margin-top: 8px;
+}
+
+.sc-section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.sc-classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.sc-class-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 12px 26px rgba(148, 163, 184, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sc-class-badge {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.sc-class-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sc-class-name {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sc-class-teacher {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.sc-class-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.sc-class-room {
+  font-weight: 500;
+}
+
+.sc-class-time {
+  color: #9ca3af;
+}
+
+.sc-class-btn {
+  margin-top: 4px;
+  align-self: flex-start;
+  border-radius: 999px;
+  border: none;
+  padding: 6px 14px;
+  background: #3f2bff;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.sc-class-btn:hover {
+  background: #312e81;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sc-page {
+    flex-direction: column;
+  }
+
+  .sc-sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .sc-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sc-main {
+    padding: 16px;
+  }
+
+  .sc-search-input {
+    width: 180px;
+  }
+}

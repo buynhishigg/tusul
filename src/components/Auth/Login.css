@@ -1,0 +1,174 @@
+/* Бүх дэлгэцийг центрлэж байгаа хэсэг */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #c1f5b8;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Том карт */
+.login-card {
+  width: 900px;
+  height: 500px;
+  border-radius: 32px;
+  background-color: #b5e5b5;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Зүүн тал */
+.login-left {
+  width: 50%;
+  padding: 40px 50px;
+  color: #053e02;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* WELCOME */
+.login-title {
+  font-size: 40px;
+  letter-spacing: 0.3em;
+  font-weight: 900;
+  margin-bottom: 80px;
+}
+
+/* Форм */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.login-field label {
+  font-size: 12px;
+  color: #012e23;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.login-field input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  border-bottom: 2px solid #040300;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #f8f5f5;
+}
+
+.login-field input::placeholder {
+  color: rgba(2, 70, 53, 0.7);
+}
+
+/* Forgot password + LOGIN */
+.login-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  margin-top: -8px;
+}
+
+.login-forgot button {
+  border: none;
+  background: none;
+  color: #011e09;
+  cursor: pointer;
+}
+
+.login-button {
+  margin-top: 6px;
+  width: 180px;
+  height: 36px;
+  background-color: #92c28e;
+  border: none;
+  border-radius: 4px;
+  color: #000906;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(18, 1, 65, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
+}
+
+.login-button:hover {
+  background-color: #79cc78;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4);
+}
+
+/* Баруун тал */
+.login-right {
+  width: 50%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Шар background shape */
+.login-right::before {
+  content: "";
+  position: absolute;
+  right: -70px;
+  top: -40px;
+  width: 120%;
+  height: 130%;
+  background-color: #91bc84;
+  border-top-left-radius: 80% 80%;
+  border-bottom-left-radius: 80% 80%;
+}
+
+
+
+
+/* Inner image container */
+.login-illus-inner {
+  width: 100%;
+  height: 85%;
+    right: -70px;
+  top: -40px;
+  width: 120%;
+  height: 130%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Actual image */
+.login-illus-img {
+  width: 70%;
+  height: 100%;
+    right: -70px;
+  object-fit: contain;
+  
+}
+
+/* Illustration — rounded image */
+.login-illustration {
+  position: absolute;
+  right: 120px;
+  bottom: 80px;
+  z-index: 5;
+  width: 250px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-illustration img {
+  width: 100%;
+  height: 900%;
+  object-fit: cover;     /* зураг илүү гоё таардаг */
+  border-radius: 9999999px;   /* ← ИРМЭГИЙГ БӨӨРӨНХИЙ БОЛГОЖ БАЙГАА */
+}
